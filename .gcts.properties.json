@@ -1,0 +1,12 @@
+{
+  "name": "xcersoylu-tax",
+  "version": "1.0.0",
+  "description": "xcersoylu-TAX",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "keepClient": "false",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true"
+  }
+}
